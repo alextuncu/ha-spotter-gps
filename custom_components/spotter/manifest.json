@@ -1,0 +1,12 @@
+{
+  "domain": "spotter",
+  "name": "Spotter GPS",
+  "version": "0.2.0",
+  "config_flow": true,
+  "integration_type": "hub",
+  "iot_class": "cloud_polling",
+  "documentation": "https://github.com/alextuncu/ha-spotter-gps",
+  "issue_tracker": "https://github.com/alextuncu/ha-spotter-gps/issues",
+  "requirements": [],
+  "codeowners": ["@alextuncu"]
+}

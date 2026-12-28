@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.storage/
+secrets.yaml
+.env
+*.har
+*.log
