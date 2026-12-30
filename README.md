@@ -2,9 +2,9 @@
 
 Shows your Spotter GPS watch in Home Assistant: where it is, its battery, and a button to ask for a fresh position.
 
-> **Unofficial.** This project is not made, approved or supported by Spotter. It uses the same private calls as the Spotter web app. Spotter can change them at any time, and this integration would then stop working. Check that Spotter's terms allow this before you use it.
+> **Unofficial.** This project is not made, approved or supported by Spotter. It uses the same private calls as the Spotter web app. Spotter can change them at any time, and this integration would then stop working. Check that Spotter's terms allow this before you use it. "Spotter" is a name of Spotter B.V., used here only to say which watch this works with.
 
-Tested with one account and one watch on Home Assistant 2026.12.3.
+Tested with one account and one watch on Home Assistant 2026.12.3 and 2026.12.4.
 
 ## What you get
 
@@ -46,7 +46,7 @@ Two settings add up:
 - **The watch** sends its position every 3, 10, 30 or 60 minutes. You choose this in Spotter. A shorter time uses more battery.
 - **Home Assistant** asks Spotter every 3 minutes.
 
-**Locate now** asks the watch straight away, then Home Assistant checks again after 30 and 90 seconds. You can press it once a minute. Each press uses watch battery.
+**Locate now** asks the watch straight away, then Home Assistant checks again after 30 and 90 seconds. You can press it once every 3 minutes. Each press uses watch battery.
 
 ## Show the watch on a person
 
@@ -54,7 +54,7 @@ Go to **Settings → People**, pick the person and add the watch's device tracke
 
 ## Privacy and security
 
-- Your password is used once to sign in and is **not stored**. Home Assistant keeps a sign-in token. Treat your Home Assistant backups as private.
+- Your password is used once to sign in and is **not stored**. Home Assistant keeps your email address and a sign-in token. Treat your Home Assistant backups as private.
 - Positions are saved in your Home Assistant history.
 - Only track someone who knows about it and agrees, or a child you are responsible for. Follow the law where you live.
 

@@ -7,8 +7,8 @@ from homeassistant.helpers.event import async_call_later
 from .api import SpotterError
 from .entity import SpotterEntity, add_watches
 
-# Each request wakes the watch and uses its battery.
-COOLDOWN = 60
+# The Spotter web app allows one request every 3 minutes; each one uses watch battery.
+COOLDOWN = 180
 # Extra reads after a request, so the answer shows up before the next regular poll.
 FOLLOW_UP = (30, 90)
 
